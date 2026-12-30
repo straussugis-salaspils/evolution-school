@@ -25,6 +25,7 @@ const htmlFiles = walk(root).filter((file) => (
 const analytics = fs.readFileSync(path.join(root, "analytics.js"), "utf8");
 const errors = [];
 const analyticsFreePages = new Set([
+  "971426-off-switch/index.html",
   "relationship-test/index.html",
   "relationship-test/relationship-challenges-online/index.html",
   "trainer/ice-cream-market/index.html",

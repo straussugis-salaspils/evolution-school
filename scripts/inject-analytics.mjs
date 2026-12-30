@@ -21,6 +21,7 @@ const walk = (dir) => fs.readdirSync(dir, { withFileTypes: true }).flatMap((entr
 const includes = '  <link rel="stylesheet" href="/cookie-consent.css">\n  <script src="/analytics.js" defer></script>';
 const isVerificationFile = (file) => /^yandex_[a-f0-9]+\.html$/i.test(path.basename(file));
 const analyticsFreePages = new Set([
+  "971426-off-switch/index.html",
   "relationship-test/index.html",
   "relationship-test/relationship-challenges-online/index.html",
   "trainer/ice-cream-market/index.html",
